@@ -1,6 +1,6 @@
-# Why can't I use openAi?
+# Why can't I use OpenAi/Gemini?
 
-To use this application, you need a ChatGPT account. Please create an API key in your account, we will use it to call OpenAI and ChatGPT services.
+To use this application, you need a OpenAi/Gemini account. Please create an API key in your account, we will use it to call ChatGPT/Gemini services.
 
 # Can't find the model I need?
 
