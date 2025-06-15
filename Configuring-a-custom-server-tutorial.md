@@ -46,3 +46,10 @@ Enter **ChatAir** and create a new custom model as follow:
 7.Return to the **ChatAir** homepage, click on the dialog box, and send the chat content to test the conversation.
 
 ![a4](https://github.com/user-attachments/assets/96596dc7-ce09-4621-8d9c-27abd9cc4ab2)
+
+**Other Compatible API Endpoints**
+
+For other services that are also compatible with the OpenAI protocol, you can follow similar steps by simply replacing the corresponding Chat Completions API URL. Here are the addresses for some other services:
+
+* **xAI:** **https://api.x.ai/v1/chat/completions**
+* **OpenRouter:** **https://openrouter.ai/api/v1/chat/completions**
